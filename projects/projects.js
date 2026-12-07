@@ -43,7 +43,7 @@ window.SHELF_PROJECTS=[
   "srcTitle": "الدليل الشامل للمحاسبة المالية والتجارية",
   "icon": "🧾",
   "tag": "فلوس",
-  "rev": 1793878913357
+  "rev": 1794808544023
  },
  {
   "id": "b:trade",
@@ -179,7 +179,7 @@ window.SHELF_PROJECTS=[
   "srcTitle": "NetSuite TF Reference — Expert Guide",
   "icon": "⚙️",
   "tag": "برمجة",
-  "rev": 1793878921081
+  "rev": 1796104750340
  },
  {
   "id": "b:niyyah",
