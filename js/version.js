@@ -1,1 +1,1 @@
-window.SHELF_VERSION={name:"1.10",code:11,built:"2026-12-07"};
+window.SHELF_VERSION={name:"1.11",code:12,built:"2026-12-15"};

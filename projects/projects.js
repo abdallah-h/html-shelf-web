@@ -43,7 +43,7 @@ window.SHELF_PROJECTS=[
   "srcTitle": "الدليل الشامل للمحاسبة المالية والتجارية",
   "icon": "🧾",
   "tag": "فلوس",
-  "rev": 1794808544023
+  "rev": 1797294582879
  },
  {
   "id": "b:trade",
@@ -61,7 +61,16 @@ window.SHELF_PROJECTS=[
   "srcTitle": "الدليل الشامل لحُسن التصرّف — للرجل العاقل",
   "icon": "🎩",
   "tag": "مهارات",
-  "rev": 1793288448215
+  "rev": 1797294388756
+ },
+ {
+  "id": "b:irtiqa",
+  "file": "dalil-alirtiqa.html",
+  "title": "دليل الارتقاء المهني: البراند والماليات والتفاوض",
+  "srcTitle": "دليل الارتقاء المهني: البراند والماليات والتفاوض",
+  "icon": "🪜",
+  "tag": "شغل",
+  "rev": 1797294384371
  },
  {
   "id": "b:moda",
@@ -143,7 +152,7 @@ window.SHELF_PROJECTS=[
   "srcTitle": "أكاديمية الموارد البشرية — مرجع تفاعلي شامل",
   "icon": "👥",
   "tag": "شغل",
-  "rev": 1793288082406
+  "rev": 1797294394559
  },
  {
   "id": "b:interview",
@@ -170,7 +179,7 @@ window.SHELF_PROJECTS=[
   "srcTitle": "أكاديمية نبتة",
   "icon": "🌱",
   "tag": "تعليم",
-  "rev": 1793281554517
+  "rev": 1797294417863
  },
  {
   "id": "b:netsuite",
@@ -179,7 +188,7 @@ window.SHELF_PROJECTS=[
   "srcTitle": "NetSuite TF Reference — Expert Guide",
   "icon": "⚙️",
   "tag": "برمجة",
-  "rev": 1796104750340
+  "rev": 1797294589429
  },
  {
   "id": "b:niyyah",
@@ -206,7 +215,7 @@ window.SHELF_PROJECTS=[
   "srcTitle": "دليل شامل: الكسل والإدمان والعادات المدمرة",
   "icon": "💪",
   "tag": "مهارات",
-  "rev": 1793288289134
+  "rev": 1797294377880
  },
  {
   "id": "b:shaghal",
@@ -256,11 +265,11 @@ window.SHELF_PROJECTS=[
  {
   "id": "b:pm",
   "file": "project-management-guide.html",
-  "title": "دليل إدارة المشاريع للمطورين",
-  "srcTitle": "دليل إدارة المشاريع للمطورين",
+  "title": "الدليل الشامل لإدارة المشاريع للمطورين",
+  "srcTitle": "الدليل الشامل لإدارة المشاريع للمطورين",
   "icon": "📊",
   "tag": "شغل",
-  "rev": 1793288276943
+  "rev": 1797294405374
  },
  {
   "id": "b:strategy",
@@ -270,6 +279,15 @@ window.SHELF_PROJECTS=[
   "icon": "🎯",
   "tag": "مهارات",
   "rev": 1793288122699
+ },
+ {
+  "id": "b:life",
+  "file": "life-guide.html",
+  "title": "الدليل الشامل للحياة",
+  "srcTitle": "الدليل الشامل للحياة",
+  "icon": "🌟",
+  "tag": "مهارات",
+  "rev": 1797294535106
  },
  {
   "id": "b:freelance",
@@ -287,7 +305,25 @@ window.SHELF_PROJECTS=[
   "srcTitle": "الدليل المرجعي الشامل — ٥٣ كتابًا",
   "icon": "📖",
   "tag": "كتب",
-  "rev": 1793281592737
+  "rev": 1797294366894
+ },
+ {
+  "id": "b:bizdev",
+  "file": "business-development.html",
+  "title": "الدليل الشامل لتطوير الأعمال وإدارتها",
+  "srcTitle": "الدليل الشامل لتطوير الأعمال وإدارتها",
+  "icon": "🏢",
+  "tag": "بيزنس",
+  "rev": 1797294412534
+ },
+ {
+  "id": "b:ishra",
+  "file": "husn-al-ishra.html",
+  "title": "الدليل الشامل لحسن العشرة الزوجية",
+  "srcTitle": "الدليل الشامل لحسن العشرة الزوجية",
+  "icon": "💞",
+  "tag": "أسرة",
+  "rev": 1797294527500
  },
  {
   "id": "b:manazil",
@@ -305,7 +341,7 @@ window.SHELF_PROJECTS=[
   "srcTitle": "دليل السيارات الشامل في مصر — من الصفر للاحتراف",
   "icon": "🚗",
   "tag": "حياة",
-  "rev": 1793281562580,
+  "rev": 1797294373025,
   "net": "photos"
  },
  {
@@ -345,6 +381,15 @@ window.SHELF_PROJECTS=[
   "rev": 1793288104057
  },
  {
+  "id": "b:logic",
+  "file": "dialogue-logic-library.html",
+  "title": "مكتبة الحوار والمنطق",
+  "srcTitle": "مكتبة الحوار والمنطق",
+  "icon": "🗣️",
+  "tag": "مهارات",
+  "rev": 1797294521447
+ },
+ {
   "id": "b:people",
   "file": "reading-people.html",
   "title": "مكتبة قراءة البشر",
@@ -360,5 +405,13 @@ window.SHELF_PROJECTS=[
   "srcTitle": "Free CV Builder — Create & Download Your Resume as PDF, Word & Text | CV Forge",
   "icon": "📄",
   "tag": "شغل"
+ },
+ {
+  "id": "b:parenting",
+  "site": "sites/parenting/index.html",
+  "title": "الدليل الشامل لتربية الأبناء من الحمل حتى البلوغ",
+  "srcTitle": "الدليل الشامل لتربية الأبناء من الحمل حتى البلوغ",
+  "icon": "👶",
+  "tag": "أسرة"
  }
 ];

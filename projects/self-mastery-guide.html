@@ -6,7 +6,7 @@
 <title>دليل شامل: الكسل والإدمان والعادات المدمرة</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="shelf-vendor:/fonts/468adc11c613.css" rel="stylesheet">
+<link href="shelf-vendor:/fonts/30a125bbf7d2.css" rel="stylesheet">
 <style>
   :root{
     --bg:#12141a;
@@ -23,8 +23,8 @@
     --text:#ece8e0;
     --text-muted:#9ca0ae;
     --text-dim:#6e7280;
-    --font-display:'Reem Kufi', sans-serif;
-    --font-body:'Tajawal', sans-serif;
+    --font-display:'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+    --font-body:'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
     --nav-h: 76px;
   }
 
@@ -552,6 +552,89 @@
   .nl-item span{ color:var(--text-muted); font-size:.88rem; line-height:1.75;}
   .nl-foot{ color:var(--teal) !important; font-weight:500; margin-bottom:0 !important;}
 
+  .step-how, .step-mistake{ margin-top:12px; border-radius:10px; padding:12px 16px; font-size:.9rem; line-height:1.85; color:var(--text-muted); max-width:640px;}
+  .step-how{ background:var(--teal-soft);}
+  .step-mistake{ background:var(--warn-soft);}
+  .step-how span, .step-mistake span{ display:block; font-size:.74rem; font-weight:700; margin-bottom:4px;}
+  .step-how span{ color:var(--teal);} .step-mistake span{ color:var(--warn);}
+  .halt{ display:grid; grid-template-columns:1fr 1fr; gap:8px; max-width:440px; margin:6px auto 14px;}
+  .halt span{ background:var(--bg-panel-2); border-radius:10px; padding:10px; font-size:.86rem; color:var(--text-muted);}
+  .halt b{ display:block; color:var(--amber); font-size:.92rem;}
+  .builder-note{ grid-column:1 / -1; color:var(--text-dim); font-size:.84rem; line-height:1.85; margin-top:4px;}
+  /* ---------- paged mode ---------- */
+  body.paged section.section{ display:none; }
+  body.paged section.section.page-active{ display:block; padding-top:calc(var(--nav-h) + 48px); min-height:calc(100vh - 120px); }
+  body.paged section.section.page-active .reveal{ opacity:1; transform:none; }
+  body.paged .hero, body.paged .home-toc{ display:none; }
+  body.paged.on-home .hero{ display:grid; }
+  body.paged.on-home .home-toc{ display:block; }
+  .home-toc{ padding-bottom:70px; }
+  .toc-title{ font-family:var(--font-display); font-weight:600; font-size:1.4rem; margin-bottom:22px; }
+  .toc-group{ margin-bottom:26px; }
+  .toc-label{ display:block; font-size:.78rem; font-weight:700; color:var(--amber); margin-bottom:10px; }
+  .toc-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(200px,1fr)); gap:10px; }
+  .toc-card{ display:block; background:var(--bg-panel); border:1px solid var(--border); border-radius:12px; padding:16px 18px; font-weight:500; font-size:.95rem; transition:.2s; }
+  .toc-card:hover{ border-color:var(--amber); color:var(--amber); transform:translateY(-2px); }
+  .pager{ display:flex; gap:12px; margin-top:56px; padding-top:28px; border-top:1px solid var(--border); }
+  .pager a{ flex:1; display:flex; flex-direction:column; gap:4px; background:var(--bg-panel); border:1px solid var(--border); border-radius:12px; padding:16px 20px; transition:.2s; min-width:0; }
+  .pager a:hover{ border-color:var(--amber); }
+  .pager .pg-dir{ font-size:.76rem; color:var(--text-dim); font-weight:700; }
+  .pager .pg-name{ font-weight:700; color:var(--text); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .pager .pg-next{ text-align:left; }
+  .pager .pg-spacer{ flex:1; }
+  .page-count{ display:block; font-size:.78rem; color:var(--text-dim); margin-bottom:6px; }
+
+  /* ---------- page summary, visited, mobile identity ---------- */
+  .page-summary{ display:flex; gap:12px; align-items:flex-start; background:var(--amber-soft); border-radius:12px; padding:14px 18px; margin:-24px 0 40px; max-width:720px; }
+  .page-summary b{ flex:none; color:var(--amber); font-size:.8rem; padding-top:2px; }
+  .page-summary span{ color:var(--text); font-size:.96rem; line-height:1.8; }
+  .sidebar-nav a.visited:not(.active)::after, .toc-card.visited::after{ content:"✓"; float:left; color:var(--teal); font-weight:700; font-size:.85rem; }
+  .toc-card.visited{ border-color:var(--teal-soft); }
+  .home-progress{ display:flex; align-items:center; gap:16px; flex-wrap:wrap; background:var(--bg-panel); border:1px solid var(--border-strong); border-radius:14px; padding:18px 22px; margin-bottom:30px; }
+  .home-progress .hp-text{ font-weight:700; font-size:.95rem; }
+  .home-progress .hp-track{ flex:1; min-width:160px; height:8px; background:var(--bg-panel-2); border-radius:999px; overflow:hidden; }
+  .home-progress .hp-fill{ height:100%; background:linear-gradient(90deg,var(--teal),var(--amber)); border-radius:999px; transition:width .4s; }
+  .kbd-hint{ display:block; margin-top:12px; font-size:.78rem; color:var(--text-dim); text-align:center; }
+  @media (max-width:600px){
+    .id-shift-row{ flex-direction:column; align-items:flex-start; gap:6px; }
+    .id-bad, .id-good{ text-align:right; min-width:0; }
+    .id-vs{ transform:rotate(-90deg); }
+    .kbd-hint{ display:none; }
+  }
+
+  /* ---------- expert additions ---------- */
+  .inline-link{ color:var(--amber); font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+  .expert-box{ margin-top:22px; background:var(--bg-panel); border:1px solid var(--border-strong); border-right:3px solid var(--amber); border-radius:14px; padding:24px 26px; }
+  .ex-tag{ display:inline-block; font-size:.74rem; font-weight:700; color:var(--amber); background:var(--amber-soft); padding:4px 12px; border-radius:999px; margin-bottom:12px; }
+  .expert-box h3{ font-family:var(--font-display); font-weight:600; font-size:1.12rem; margin-bottom:10px; }
+  .expert-box p{ color:var(--text-muted); font-size:.94rem; line-height:1.9; margin-top:10px; }
+  .expert-box p b{ color:var(--text); }
+  .sg-grid{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:6px; }
+  .sg-item{ border-radius:10px; padding:16px; display:flex; flex-direction:column; gap:6px; font-size:.9rem; color:var(--text-muted); line-height:1.8; }
+  .sg-item.good{ background:var(--teal-soft); } .sg-item.bad{ background:var(--warn-soft); }
+  .sg-item b{ font-size:1rem; } .sg-item.good b{ color:var(--teal); } .sg-item.bad b{ color:var(--warn); }
+  .sg-quote{ color:var(--text); font-weight:700; }
+  .stage-row{ display:grid; grid-template-columns:repeat(5,1fr); gap:10px; margin-bottom:18px; }
+  .stage-btn{ background:var(--bg-panel); border:1px solid var(--border-strong); border-radius:12px; padding:16px 10px; display:flex; flex-direction:column; align-items:center; gap:4px; text-align:center; transition:.2s; }
+  .stage-btn:hover{ border-color:var(--amber); }
+  .stage-btn.active{ background:var(--amber-soft); border-color:var(--amber); }
+  .st-num{ width:28px; height:28px; border-radius:50%; background:var(--bg-panel-2); color:var(--amber); font-weight:700; display:flex; align-items:center; justify-content:center; font-size:.85rem; }
+  .st-name{ font-weight:700; font-size:.93rem; color:var(--text); }
+  .st-sub{ font-size:.76rem; color:var(--text-dim); }
+  .stage-detail{ background:var(--bg-panel); border:1px solid var(--border-strong); border-radius:16px; padding:26px; min-height:120px; margin-bottom:20px; }
+  .stage-empty{ color:var(--text-dim); font-size:.93rem; }
+  .st-sign{ font-size:1.05rem; font-weight:700; color:var(--text); margin-bottom:16px; }
+  .st-cols{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:18px; }
+  .st-need, .st-avoid{ border-radius:10px; padding:16px; font-size:.92rem; line-height:1.85; color:var(--text-muted); }
+  .st-need{ background:var(--teal-soft); } .st-avoid{ background:var(--warn-soft); }
+  .st-need span, .st-avoid span{ display:block; font-size:.76rem; font-weight:700; margin-bottom:6px; }
+  .st-need span{ color:var(--teal); } .st-avoid span{ color:var(--warn); }
+  .stage-note{ color:var(--text-muted); font-size:.92rem; line-height:1.9; background:var(--bg-panel-2); border-radius:12px; padding:16px 20px; }
+  @media (max-width:860px){
+    .stage-row{ grid-template-columns:1fr 1fr; }
+    .st-cols, .sg-grid{ grid-template-columns:1fr; }
+  }
+
   /* ---------- responsive ---------- */
   @media (max-width:860px){
     .hero{ grid-template-columns:1fr; padding-top:calc(var(--nav-h) + 36px); }
@@ -582,7 +665,7 @@
       <button class="menu-btn" id="menuBtn" aria-label="القائمة" title="القائمة">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
-      <span class="brand">دليل التحرر من العادة</span>
+      <a href="#home" class="brand">دليل التحرر من العادة</a>
     </div>
     <button class="theme-toggle" id="themeToggle" aria-label="تبديل المظهر" title="تبديل المظهر">
       <svg class="t-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -601,6 +684,7 @@
   <nav class="sidebar-nav">
     <div class="sb-group">
       <span class="sb-label">ابدأ من هنا</span>
+      <a href="#home">الصفحة الرئيسية</a>
       <a href="#quiz">اعرف نوعك</a>
     </div>
     <div class="sb-group">
@@ -616,7 +700,8 @@
       <a href="#urge">لحظة الرغبة</a>
       <a href="#identity">الهوية</a>
       <a href="#why">الـ"ليه" العميق</a>
-      <a href="#distinction">المفاهيم الثلاثة</a>
+      <a href="#stages">مراحل التغيير</a>
+      <a href="#distinction">عادة ولا إدمان؟</a>
     </div>
     <div class="sb-group">
       <span class="sb-label">العلاج والأدوات</span>
@@ -643,7 +728,7 @@
   <div>
     <span class="hero-eyebrow">دليل شامل ومنظم</span>
     <h1>كل كسل وكل إدمان<br>بيمشي في <span>نفس الحلقة</span></h1>
-    <p>دليل عملي يرتب أنواع الكسل والإدمان والعادات السيئة اللي بتأخر الإنسان، ويوريك الآلية النفسية الواحدة اللي بتحركهم كلهم، وطريقة عملية لكسرها خطوة بخطوة.</p>
+    <p>دليل عملي يرتب أنواع الكسل والإدمان والعادات السيئة اللي بتأخر الإنسان، ويوريك الآلية النفسية المشتركة اللي ورا أغلبهم، وطريقة عملية لكسرها خطوة بخطوة.</p>
     <div class="cta-row">
       <a href="#quiz" class="btn btn-primary">اعرف نوعك أولاً</a>
       <a href="#mechanism" class="btn btn-ghost">افهم الآلية</a>
@@ -656,10 +741,10 @@
 
   <div>
     <div class="loop-card">
-      <svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <svg viewBox="-70 0 560 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" direction="ltr">
         <circle cx="210" cy="210" r="150" fill="none" stroke="var(--border-strong)" stroke-width="1.5" stroke-dasharray="2 8"/>
         <!-- nodes -->
-        <g font-family="Tajawal, sans-serif" font-size="13" font-weight="700">
+        <g font-family="Noto Sans Arabic, sans-serif" font-size="13" font-weight="700">
           <!-- N1 top: محفز -->
           <circle cx="210" cy="60" r="9" fill="var(--amber)"/>
           <text x="210" y="36" text-anchor="middle" fill="var(--text)">محفّز</text>
@@ -689,12 +774,13 @@
           <polygon points="100,259 88,251 105,243" />
           <polygon points="131,98 119,90 138,84" />
         </g>
-        <text x="210" y="215" text-anchor="middle" fill="var(--text-dim)" font-family="Reem Kufi" font-size="15">حلقة الهروب</text>
+        <text x="210" y="215" text-anchor="middle" fill="var(--text-dim)" font-family="Noto Sans Arabic, sans-serif" font-size="15">حلقة الهروب</text>
       </svg>
     </div>
     <p class="loop-caption">نفس الحلقة، خمس محطات، آلاف الأشكال</p>
   </div>
 </header>
+<div class="wrap home-toc" id="homeToc"></div>
 
 <!-- ========== QUIZ ========== -->
 <section class="section" id="quiz">
@@ -766,17 +852,17 @@
   <div class="wrap">
     <span class="eyebrow">جذر المشكلة</span>
     <h2 class="section-title reveal">الآلية النفسية المشتركة</h2>
-    <p class="section-lede reveal">السر إن الكسل والإدمان والعادة السيئة مش معارك منفصلة. هم كلهم نسخة من نفس الحلقة، وفهمها هو اللي بيخلي المواجهة ممكنة.</p>
+    <p class="section-lede reveal">السر إن الكسل والإدمان والعادة السيئة مش معارك منفصلة. أغلبهم نسخ مختلفة من نفس الحلقة، وفهمها هو اللي بيخلي المواجهة ممكنة.</p>
 
     <div class="flow reveal">
       <span class="flow-pill warn">محفّز (ملل / توتر / ألم)</span>
-      <span class="flow-arrow">→</span>
+      <span class="flow-arrow">←</span>
       <span class="flow-pill">رغبة وتوق</span>
-      <span class="flow-arrow">→</span>
+      <span class="flow-arrow">←</span>
       <span class="flow-pill">سلوك هروبي</span>
-      <span class="flow-arrow">→</span>
+      <span class="flow-arrow">←</span>
       <span class="flow-pill">راحة مؤقتة (دوبامين)</span>
-      <span class="flow-arrow">→</span>
+      <span class="flow-arrow">←</span>
       <span class="flow-pill warn">ذنب وفراغ</span>
       <span class="flow-arrow">↻</span>
     </div>
@@ -788,7 +874,7 @@
       </div>
       <div class="mech-box reveal">
         <h3>ليه قوة الإرادة لوحدها مش كفاية؟</h3>
-        <p>الإرادة بتقاوم في لحظة المحفز، لكنها بتتعب بسرعة. المعركة الحقيقية مش "تقاوم أكتر"، لكن "تقصّر الحلقة" من جذرها: تقلل المحفزات، وتدوّر على راحة بديلة أسرع وأرخص من السلوك المدمر.</p>
+        <p>الأبحاث لقت إن الناس اللي عندها "ضبط نفس عالي" مش بتقاوم الإغراء أكتر من غيرها، هي بتتعرّض له أقل، لأنها رتّبت حياتها بحيث ما تقابلوش أصلًا. عشان كده المعركة الحقيقية مش "تقاوم أكتر"، لكن "تقصّر الحلقة" من جذرها: تقلل المحفزات، وتدوّر على راحة بديلة أسرع وأرخص من السلوك المدمر.</p>
       </div>
     </div>
 
@@ -803,6 +889,16 @@
         <h3>زلّة مش انتكاسة</h3>
         <p>في فرق ضخم بين "وقعت مرة" و"رجعت تاني خالص". الزلة موقف واحد، والانتكاسة بتحصل لما الزلة تتبعها موجة ذنب وجلد ذات بتقول "خلاص خربت كل حاجة" فترجع للسلوك بالكامل. الزلة مش بتلغي تقدّمك، اللي بيلغيه هو ردة فعلك القاسية عليها. ارجع كمّل من نفس النقطة بهدوء.</p>
       </div>
+    </div>
+
+    <div class="expert-box reveal">
+      <span class="ex-tag">ليه جلد الذات بيرجّعك للسلوك؟</span>
+      <h3>الفرق بين الذنب والخزي</h3>
+      <div class="sg-grid">
+        <div class="sg-item good"><b>الذنب</b><span class="sg-quote">"أنا عملت حاجة غلط."</span><span>بيركّز على الفعل، فبيخلّيك تصلّحه وتتعلم منه. الأبحاث بتربطه بتحمّل المسؤولية والتغيير.</span></div>
+        <div class="sg-item bad"><b>الخزي</b><span class="sg-quote">"أنا شخص وحش وفاشل."</span><span>بيركّز على هويتك كلها، فبيخلّيك تستخبى وتهرب. والهروب ده بالظبط هو اللي بيغذّي الحلقة من تاني.</span></div>
+      </div>
+      <p>عشان كده الشفقة بالنفس مش "دلع" ولا تبرير. الأبحاث بتقول إن الناس اللي بتعامل نفسها بتفهّم بعد الغلطة بتتحمّل مسؤوليتها أكتر وبترجع للخطة أسرع من اللي بتجلد نفسها.</p>
     </div>
   </div>
 </section>
@@ -846,7 +942,7 @@
     </div>
 
     <div class="brain-note reveal">
-      <b>ليه ده مهم تعرفه؟</b> لأن أغلب الناس بتستسلم في المرحلة الأولى وهي فاكرة إن الصعوبة دي هتفضل للأبد. الحقيقة إن الصعوبة نفسها مؤقتة وبتقل بالتدريج — بس بشرط إنك تعدّي المرحلة دي من غير ما ترجع تغذّي الحلقة.
+      <b>ملاحظة:</b> المدد دي تقريبية وبتختلف كتير حسب نوع المادة أو السلوك، ومدة الاستخدام، والشخص نفسه. ومع بعض المواد، أعراض الأيام الأولى محتاجة متابعة طبية.<br><br><b>ليه ده مهم تعرفه؟</b> لأن أغلب الناس بتستسلم في المرحلة الأولى وهي فاكرة إن الصعوبة دي هتفضل للأبد. الحقيقة إن الصعوبة نفسها مؤقتة وبتقل بالتدريج — بس بشرط إنك تعدّي المرحلة دي من غير ما ترجع تغذّي الحلقة.
     </div>
   </div>
 </section>
@@ -899,17 +995,17 @@
     <div class="id-shift reveal">
       <div class="id-shift-row">
         <span class="id-bad">"بحاول أبطّل تدخين"</span>
-        <span class="id-vs">→</span>
+        <span class="id-vs">←</span>
         <span class="id-good">"أنا مش مدخّن"</span>
       </div>
       <div class="id-shift-row">
         <span class="id-bad">"لازم أذاكر"</span>
-        <span class="id-vs">→</span>
+        <span class="id-vs">←</span>
         <span class="id-good">"أنا شخص بيتعلّم كل يوم"</span>
       </div>
       <div class="id-shift-row">
         <span class="id-bad">"نفسي أبطّل تأجيل"</span>
-        <span class="id-vs">→</span>
+        <span class="id-vs">←</span>
         <span class="id-good">"أنا شخص بينفّذ اللي بيقرره"</span>
       </div>
       <p class="id-note">كل مرة تعمل فيها فعل صغير يتماشى مع الهوية اللي عايزها، انت بتصوّت لنفسك إنك بقيت الشخص ده. التغيير مجموع أصوات صغيرة متراكمة، مش قرار واحد كبير.</p>
@@ -945,8 +1041,23 @@
 
     <div class="why-action reveal">
       <span class="why-action-label">جرّب دلوقتي</span>
-      <p>اسأل نفسك "ليه عايز أغيّر ده؟" وكل ما تجاوب، اسأل "وليه ده مهم؟" تاني. كرر لحد ما توصل لإجابة تلمسك فعلاً. الإجابة دي هي اللي هتصحيك في اليوم اللي مش لاقي فيه أي حماس — فاكتبها في "خطتي الشخصية" تحت.</p>
+      <p>اسأل نفسك "ليه عايز أغيّر ده؟" وكل ما تجاوب، اسأل "وليه ده مهم؟" تاني. كرر لحد ما توصل لإجابة تلمسك فعلاً. الإجابة دي هي اللي هتصحيك في اليوم اللي مش لاقي فيه أي حماس — فاكتبها في صفحة <a href="#myplan" class="inline-link">خطتي الشخصية</a>.</p>
     </div>
+  </div>
+</section>
+
+<!-- ========== STAGES OF CHANGE ========== -->
+<section class="section" id="stages">
+  <div class="wrap">
+    <span class="eyebrow">اعرف انت فين</span>
+    <h2 class="section-title reveal">مراحل الاستعداد للتغيير</h2>
+    <p class="section-lede reveal">من أشهر النماذج اللي بيستخدمها المعالجين في الإدمان والعادات: الناس مش بتتغير بقرار واحد، لكن بتعدّي على مراحل. وأكبر سبب للفشل إنك تطبّق أدوات مرحلة متقدمة وانت لسه في مرحلة بدري. اختار المرحلة اللي شبهك دلوقتي:</p>
+
+    <div class="stage-row reveal" id="stageRow"></div>
+    <div class="stage-detail reveal" id="stageDetail">
+      <span class="stage-empty">اضغط على المرحلة اللي حاسس إنك فيها عشان تشوف المطلوب منك فيها بالظبط.</span>
+    </div>
+    <p class="stage-note reveal">مهم تعرف: الحركة بين المراحل مش دايمًا في خط مستقيم. ناس كتير بترجع لمرحلة قبلها بعد زلة، وبتعدّي على الدورة أكتر من مرة قبل ما التغيير يثبت. ده جزء طبيعي من الطريق، مش رجوع لنقطة الصفر.</p>
   </div>
 </section>
 
@@ -954,8 +1065,8 @@
 <section class="section" id="distinction">
   <div class="wrap">
     <span class="eyebrow">صحّح المفهوم</span>
-    <h2 class="section-title reveal">عادة ولا إدمان ولا اضطراب؟</h2>
-    <p class="section-lede reveal">الناس بتخلط بين التلاتة، والخلط ده بيأثر على نوع المساعدة المطلوبة. الفرق مش في السلوك نفسه، لكن في درجة السيطرة والأثر والحاجة للتدخل.</p>
+    <h2 class="section-title reveal">عادة ولا استخدام ضار ولا إدمان؟</h2>
+    <p class="section-lede reveal">المختصين بيشوفوا الموضوع كخط متدرّج مش كخانات منفصلة. نفس السلوك ممكن يكون عادة عند حد وإدمان عند حد تاني. الفرق مش في السلوك نفسه، لكن في درجة السيطرة، وحجم الضرر، وهل بتكمّل رغم الضرر.</p>
 
     <div class="dist-grid">
       <div class="dist-card reveal">
@@ -970,28 +1081,33 @@
       </div>
 
       <div class="dist-card reveal">
-        <div class="dist-head"><span class="dist-dot amber"></span><h3>إدمان</h3></div>
-        <p class="dist-def">اعتماد قهري على سلوك أو مادة، مع فقدان السيطرة رغم معرفتك بالضرر.</p>
+        <div class="dist-head"><span class="dist-dot amber"></span><h3>استخدام ضار</h3></div>
+        <p class="dist-def">السلوك بدأ يسبب ضرر حقيقي، والسيطرة بدأت تفلت، بس لسه مش وصلت لفقدانها الكامل.</p>
         <ul class="dist-list">
-          <li>محاولات توقف متكررة بتفشل</li>
-          <li>أثر واضح على الحياة والعلاقات</li>
-          <li>ممكن يكون فيه أعراض انسحاب</li>
+          <li>بتعمله أكتر أو لوقت أطول من اللي ناويه</li>
+          <li>بدأ يأثر على النوم أو الشغل أو العلاقات</li>
+          <li>الناس القريبة بدأت تعلّق عليه</li>
         </ul>
-        <div class="dist-foot">المطلوب: دعم منظّم وغالبًا متخصص</div>
+        <div class="dist-foot">المطلوب: خطة منظمة واستشارة مبكرة — دي أنسب مرحلة للتدخل</div>
       </div>
 
       <div class="dist-card reveal">
-        <div class="dist-head"><span class="dist-dot warn"></span><h3>اضطراب نفسي</h3></div>
-        <p class="dist-def">حالة طبية ليها معايير تشخيصية، السلوك فيها عرض لمشكلة أعمق مش المشكلة نفسها.</p>
+        <div class="dist-head"><span class="dist-dot warn"></span><h3>إدمان (اضطراب)</h3></div>
+        <p class="dist-def">حالة طبية ليها معايير تشخيصية معتمدة: فقدان السيطرة، والاستمرار رغم الضرر الواضح.</p>
         <ul class="dist-list">
-          <li>بيأثر على الأداء اليومي بشكل كبير</li>
-          <li>مش بيستجيب للإرادة أو النصيحة وحدها</li>
-          <li>محتاج تقييم وتشخيص مهني</li>
+          <li>محاولات توقف متكررة بتفشل</li>
+          <li>السلوك بقى محور اليوم على حساب حاجات أساسية</li>
+          <li>ممكن يكون فيه تحمّل (محتاج أكتر) أو أعراض انسحاب</li>
         </ul>
         <div class="dist-foot">المطلوب: تشخيص وعلاج من مختص</div>
       </div>
     </div>
     <p class="dist-note reveal">القاعدة البسيطة: <b>كل ما قلّت سيطرتك وزاد الأثر، كل ما الحاجة للمساعدة المتخصصة زادت.</b> مفيش عيب في إنك تطلب تقييم — ده أذكى من إنك تخمّن لوحدك.</p>
+    <div class="expert-box reveal">
+      <span class="ex-tag">مفهوم يعرفه المختصين</span>
+      <h3>التشخيص المزدوج: لما الإدمان مش لوحده</h3>
+      <p>كتير جدًا الإدمان بيكون مصاحب لاضطراب نفسي تاني زي الاكتئاب أو القلق أو تشتّت الانتباه أو صدمة قديمة. ساعات الاضطراب ده بيكون هو السبب، والإدمان محاولة لعلاج النفس بنفسها. لو اتعالج الإدمان بس والسبب فضل، فرص الانتكاسة بتعلى جدًا. عشان كده لو حاسس إن وراك حاجة أعمق، قول للمختص عليها من الأول، لأن العلاج الأنجح بيتعامل مع الاتنين مع بعض.</p>
+    </div>
   </div>
 </section>
 
@@ -1025,6 +1141,7 @@
       <div class="builder-output" id="builderOut">
         <span class="builder-empty">اختر محفّز وبديل عشان تتكوّن خطتك الشخصية.</span>
       </div>
+      <p class="builder-note">ليه الصيغة دي بالذات؟ الأبحاث في علم النفس بتسمّيها "خطط لو–يبقى" (Implementation Intentions)، ولقت إن ربط موقف محدد بفعل محدد مسبقًا بيزوّد فرص التنفيذ بشكل واضح، لأن القرار بيتاخد وانت هادي مش في لحظة الرغبة.</p>
     </div>
   </div>
 </section>
@@ -1087,6 +1204,14 @@
         <input type="text" id="mpWhy" class="j-input" placeholder="مثلاً: عايز أحترم نفسي وأحس إني مسيطر على حياتي">
       </div>
       <div class="mp-field">
+        <label>الشخص اللي هكلّمه في لحظة الضعف:</label>
+        <input type="text" id="mpPerson" class="j-input" placeholder="مثلاً: أخويا أحمد — ورقمه محفوظ عندي في المفضلة">
+      </div>
+      <div class="mp-field">
+        <label>لو وقعت، هعمل إيه:</label>
+        <input type="text" id="mpSlip" class="j-input" placeholder="مثلاً: مش هجلد نفسي، هكتب اللي سبقها، وبكره بالذات أرجع للخطة">
+      </div>
+      <div class="mp-field">
         <label>خطوتي الصغيرة النهارده:</label>
         <input type="text" id="mpStep" class="j-input" placeholder="مثلاً: أسيب الموبايل بره الأوضة">
       </div>
@@ -1094,7 +1219,7 @@
       <div class="mp-preview" id="mpPreview"></div>
       <div class="mp-actions">
         <button class="btn btn-primary" id="mpPrint">🖨️ اطبع / احفظ PDF</button>
-        <button class="btn btn-ghost" id="mpFill">املأ من اختياراتي فوق</button>
+        <button class="btn btn-ghost" id="mpFill">املأ من أداة "ابنِ بديلك"</button>
       </div>
     </div>
   </div>
@@ -1147,6 +1272,12 @@
     <div class="rl-note reveal">
       <b>القاعدة الذهبية:</b> كل انتكاسة فعلية سبقها علامات في المرحلة الأولى والتانية. لو راجعت نفسك أسبوعيًا على العلامات دي، هتمسك الموضوع بدري وهتوفّر على نفسك دورة كاملة من الألم.
     </div>
+    <div class="expert-box reveal">
+      <span class="ex-tag">فخ شائع</span>
+      <h3>الإدمان البديل: لما السلوك يغيّر شكله بس</h3>
+      <p>بعد ما تبطّل سلوك، المخ بيدوّر على مصدر تاني لنفس الراحة السريعة. فناس كتير بتبطّل التدخين وتزوّد الأكل، أو تبطّل الألعاب وتغرق في السوشيال ميديا، أو تبطّل مادة وتغرق في الشغل أو التسوق. الحلقة ما اتكسرتش، هي بس غيّرت شكلها.</p>
+      <p><b>إزاي تعرف؟</b> لو لاحظت إن سلوك جديد بدأ يزيد بسرعة بعد ما بطّلت القديم، وبتلجأله في نفس المواقف ونفس المشاعر، ده إنذار. العلاج إنك ترجع للمحفّز الأصلي وتتعامل معاه، مش إنك تحارب السلوك الجديد لوحده.</p>
+    </div>
   </div>
 </section>
 
@@ -1155,7 +1286,7 @@
   <div class="wrap">
     <span class="eyebrow">قبل أي خطة</span>
     <h2 class="section-title reveal">أساس كل تغيير</h2>
-    <p class="section-lede reveal">قوة الإرادة مش مصدر لا نهائي، دي طاقة بتشحن وبتفضى. لو الأساس ده مهدوم، أي خطة هتنهار مهما كانت قوية. الأربع حاجات دول التربة اللي بيكبر فيها أي تغيير.</p>
+    <p class="section-lede reveal">ضبط النفس بيتأثر جدًا بحالتك: قلة النوم والجوع والتوتر والعزلة بيخلّوا أي إغراء أصعب في المقاومة. لو الأساس ده مهدوم، أي خطة هتنهار مهما كانت قوية. الأربع حاجات دول التربة اللي بيكبر فيها أي تغيير.</p>
 
     <div class="found-grid">
       <div class="found-card reveal">
@@ -1219,7 +1350,7 @@
         <div class="check-msg" id="check-msg">اختر العبارات اللي تنطبق عليك عشان تشوف رسالة مناسبة.</div>
         <button class="reset-btn" id="reset-btn">إعادة تعيين</button>
       </div>
-      <p class="check-disclaimer">القائمة دي أداة وعي بسيطة، مش أداة تشخيص. القرار الحقيقي بياخده مختص متخصص لو الموضوع محتاج كده.</p>
+      <p class="check-disclaimer">القائمة دي أداة وعي بسيطة، مش أداة تشخيص. القرار الحقيقي بياخده مختص لو الموضوع محتاج كده. ولو عندك أفكار إنك تأذي نفسك، دي مش حاجة تتعدّ هنا — كلّم 16328 أو روح أقرب طوارئ دلوقتي.</p>
     </div>
   </div>
 </section>
@@ -1243,6 +1374,9 @@
         </ul>
       </div>
       <div class="reveal">
+        <div class="help-note" style="margin-bottom:16px;">
+          <p><b>علامات طوارئ — كلّم 123 فورًا:</b> لو حد فقد الوعي ومش بيصحى، أو تنفّسه بطيء جدًا أو بيشخّر بشكل غريب، أو شفايفه أو أطرافه زرقا، أو جاله تشنّج بعد ما أخد مادة أو أدوية. لحد ما الإسعاف توصل، نيّمه على جنبه وما تسيبوش لوحده.</p>
+        </div>
         <h3>الخطوة التالية</h3>
         <div class="help-note">
           <p style="margin-bottom:12px;"><b>تنبيه طبي مهم:</b> التوقف المفاجئ عن الكحول أو المهدئات (زي بعض أدوية القلق والنوم) بعد استخدام منتظم ممكن يسبب أعراض انسحاب خطيرة على الصحة. في الحالات دي التوقف لازم يكون تحت إشراف طبيب، مش بقرار فردي مفاجئ.</p>
@@ -1252,12 +1386,22 @@
           <span class="hl-title">أرقام دعم رسمية في مصر</span>
           <a class="hl-item" href="tel:16023"><span class="hl-num">16023</span><span class="hl-desc">الخط الساخن لصندوق مكافحة وعلاج الإدمان — شغال ٢٤ ساعة، والعلاج مجاني بحسب الصندوق، وبيقدّم مشورة للأسر كمان</span></a>
           <a class="hl-item" href="tel:16328"><span class="hl-num">16328</span><span class="hl-desc">الخط الساخن للأمانة العامة للصحة النفسية (وزارة الصحة) — استشارات ودعم نفسي على مدار اليوم</span></a>
-          <p class="hl-note">لو انت برّه مصر، دوّر على خط الدعم النفسي أو علاج الإدمان المحلي في بلدك. وفي أي موقف فيه خطر فوري على حياتك أو حياة حد، كلّم الإسعاف أو الطوارئ مباشرة.</p>
+          <p class="hl-note">لو انت برّه مصر، دوّر على خط الدعم النفسي أو علاج الإدمان المحلي في بلدك. وفي أي موقف فيه خطر فوري على حياتك أو حياة حد، كلّم الإسعاف على <a href="tel:123" class="inline-link">123</a> أو روح أقرب طوارئ مباشرة.</p>
         </div>
       </div>
     </div>
 
     <div class="reveal" style="margin-top:42px; border-top:1px solid var(--border); padding-top:42px;">
+      <h3 style="font-family:var(--font-display); font-weight:600; font-size:1.1rem; margin-bottom:16px;">إيه اللي بيحصل في أول زيارة لمختص؟</h3>
+      <p style="color:var(--text-muted); font-size:.94rem; margin-bottom:14px; line-height:1.85;">الخوف من المجهول سبب كبير إن ناس كتير بتأجّل طلب المساعدة. الصورة الحقيقية أبسط بكتير:</p>
+      <ul class="help-list" style="margin-bottom:36px;">
+        <li>غالبًا الجلسة الأولى كلام وأسئلة: عن السلوك، من امتى، بيأثر إزاي على حياتك، وصحتك العامة</li>
+        <li>المختص مش بيحكم عليك، وده شغله اليومي، فمفيش حاجة هتقولها هتصدمه</li>
+        <li>ممكن يطلب تحاليل بسيطة لو شاكك في سبب جسدي (زي الأنيميا أو الغدة)</li>
+        <li>العلاج مش دايمًا أدوية؛ كتير منه علاج سلوكي وجلسات، والدواء بيتقرر حسب الحالة</li>
+        <li>من حقك تسأل عن السرية، وعن الخطة، وعن المدة المتوقعة، ومن حقك تغيّر المختص لو ما ارتحتش</li>
+        <li>عشان تستفيد أكتر، خد معاك تسجيلات "مذكرة المحفّزات" و"خطتي" من الدليل ده</li>
+      </ul>
       <h3 style="font-family:var(--font-display); font-weight:600; font-size:1.1rem; margin-bottom:16px;">لو الشخص ده حد بتحبه مش انت</h3>
       <ul class="help-list" style="columns:2; column-gap:40px;">
         <li>اتكلم من مكان القلق مش اللوم؛ الاتهام بيزود الإنكار</li>
@@ -1266,6 +1410,9 @@
         <li>اهتم بنفسك انت كمان؛ مينفعش تساعد وانت منهار</li>
         <li>شجّعه يلجأ لمختص بدل ما تحاول تبقى المعالج بنفسك</li>
         <li>متغطّيش على نتائج سلوكه بشكل بيحميه من إدراك المشكلة</li>
+        <li>اختار وقت هادي يكون فيه فايق، مش وقت الأزمة أو وهو تحت تأثير حاجة</li>
+        <li>لاحظ وشجّع أي خطوة إيجابية مهما كانت صغيرة؛ ده بيفرق أكتر من النقد المستمر</li>
+        <li>الأبحاث لقت إن التواصل الهادي المستمر من الأسرة بيقنع ناس أكتر تدخل العلاج من المواجهة الجماعية المفاجئة</li>
       </ul>
     </div>
   </div>
@@ -1273,7 +1420,7 @@
 
 <footer>
   <div class="wrap">
-    <p style="margin-bottom:14px;">تقدّمك (المذكرة، الخطة، التحدي، التحقق) محفوظ على جهازك فقط. <button id="clearData" class="reset-btn">امسح بياناتي</button></p>
+    <p style="margin-bottom:14px;">تقدّمك (المذكرة، الخطة، التحدي، التحقق، والصفحات اللي قريتها) محفوظ على جهازك فقط. <button id="clearData" class="reset-btn">امسح بياناتي</button></p>
     <p>هذا الدليل لأغراض توعوية وتنظيمية، ولا يُغني عن استشارة طبيب نفسي أو معالج متخصص في الإدمان عند الحاجة. كل حالة ليها سياقها الخاص.</p>
   </div>
 </footer>
@@ -1349,13 +1496,23 @@ const substanceData = [
     tip: "ده النوع اللي <b>محتاج دعم متخصص</b> غالبًا، مش بس إرادة شخصية. التوقف المفاجئ من بعض المواد ممكن يكون خطير جسديًا، فلازم إشراف طبي."
   },
   {
-    title: "التدخين والنيكوتين",
+    title: "المسكّنات والمهدئات",
+    status: "official", statusText: "تشخيص طبي معتمد (اضطراب تعاطي المواد)",
+    sub: "إدمان أدوية — الأخطر لأنه بيبان بريء",
+    desc: "أدوية بتبدأ غالبًا بوصفة أو 'نصيحة صاحب' لعلاج ألم أو قلق أو أرق، وبعدين بتتحول لاعتماد. زي المسكّنات القوية والمنوّمات وبعض أدوية القلق.",
+    root: "الدواء بيدّي راحة سريعة وحقيقية من ألم أو توتر، فالمخ بيربطه بالأمان. ولأن مصدره صيدلية مش شارع، الشخص بيقنع نفسه إنه 'بيتعالج' مش 'بيدمن'، وده بيأخّر الاعتراف بالمشكلة.",
+    scenario: "مصطفى أخد مسكّن بعد عملية، الألم راح من شهور، بس لسه بياخده كل يوم 'عشان يقدر يشتغل'، وبيدوّر على صيدليات مختلفة عشان يجيبه.",
+    signs: ["أخذ الدواء بعد ما السبب الطبي انتهى", "زيادة الجرعة من غير رجوع للطبيب", "اللجوء لأكتر من طبيب أو صيدلية عشان تجيبه", "قلق شديد لو الدواء خلص"],
+    tip: "<b>تحذير مهم:</b> خلط المهدئات أو المسكّنات القوية مع الكحول أو مع بعضها ممكن يبطّأ التنفس لدرجة خطيرة. و<b>متوقفش فجأة لوحدك</b> — التوقف المفاجئ عن المهدئات تحديدًا ممكن يكون خطير. كلّم الطبيب بصراحة عن الجرعة الفعلية اللي بتاخدها، وهو يعمل لك خطة تقليل تدريجي آمنة."
+  },
+  {
+    title: "التدخين والشيشة والفيب",
     status: "official", statusText: "تشخيص طبي معتمد (اضطراب تعاطي التبغ)",
     sub: "إدمان مقبول اجتماعيًا",
     desc: "إدمان مادة بتدخل الدورة الدموية بسرعة، ومقبول اجتماعيًا أكتر من غيره، وده بالظبط اللي بيخليه أصعب في الاعتراف بيه كمشكلة.",
     root: "النيكوتين بيرتبط بطقوس ولحظات (القهوة، التوتر، البريك)، فالإدمان مش بس كيميائي، ده ارتباط نفسي بمواقف بتطلب 'الراحة' المعتادة.",
     scenario: "منى بتقول 'أنا مش مدمنة، ببطّل ساعة ما أحب'، بس كل ما تحاول، أول موقف توتر بيرجّعها للسيجارة.",
-    signs: ["الحاجة للتدخين في مواقف توتر متكررة", "الشعور بالقلق لما السجائر مش متوفرة", "محاولات إقلاع متكررة من غير استمرارية"],
+    signs: ["الاعتقاد إن الشيشة أو الفيب 'أخف' من السجاير (الشيشة فيها نيكوتين وقطران وأول أكسيد كربون، وجلسة واحدة ممكن تعادل سجاير كتير)", "الحاجة للتدخين في مواقف توتر متكررة", "الشعور بالقلق لما السجائر مش متوفرة", "محاولات إقلاع متكررة من غير استمرارية"],
     tip: "حدد <b>المواقف المحفزة</b> (القهوة، التوتر، الاجتماعات) وغيّر الروتين حواليها. واعرف إن فرص النجاح بتزيد بشكل كبير لما تجمع بين الدعم السلوكي و<b>بدائل النيكوتين أو علاج دوائي بإشراف طبيب</b>، بدل الاعتماد على الإرادة لوحدها."
   },
   {
@@ -1376,7 +1533,7 @@ const behavioralData = [
     status: "pattern", statusText: "مش تشخيص رسمي حاليًا، لكنه نمط قهري موثّق بأبحاث كتير",
     sub: "إدمان سلوكي",
     desc: "التحقق القهري من الإشعارات والتطبيقات، وفقدان ساعات من الوقت بلا وعي حقيقي بمرورها.",
-    root: "التطبيقات مصمّمة عمدًا لتدّي مكافآت عشوائية سريعة (لايك، إشعار، فيديو جديد)، وده بالظبط نفس آلية ماكينة القمار. المخ بيتعلّق بالتوقع، مش بالمحتوى نفسه.",
+    root: "التطبيقات مصمّمة عمدًا لتدّي مكافآت عشوائية سريعة (لايك، إشعار، فيديو جديد)، وده شبه الآلية اللي بتشتغل بيها ماكينات القمار. المخ بيتعلّق بالتوقع، مش بالمحتوى نفسه.",
     scenario: "نور قالت 'هبص بصة سريعة'، ورفعت عينها لقت ساعة عدّت وهي بتتنطط من فيديو لفيديو من غير سبب.",
     signs: ["فتح الموبايل تلقائيًا من غير سبب", "فقدان الإحساس بالوقت أثناء التصفح", "قلق لو الموبايل مش في إيدك"],
     tip: "شيل التطبيق من <b>الشاشة الرئيسية</b> أو حط حد زمني يومي. البيئة أقوى من الإرادة هنا."
@@ -1395,8 +1552,8 @@ const behavioralData = [
     title: "إدمان المحتوى الإباحي",
     status: "partial", statusText: "بيتصنّف طبيًا تحت 'السلوك الجنسي القهري'، والمصطلح 'إدمان' نفسه محل نقاش علمي",
     sub: "إدمان سلوكي",
-    desc: "استهلاك متكرر بيشوّه الإدراك الطبيعي للعلاقات والمتعة، وبيحتاج تحفيز أقوى مع الوقت للوصول لنفس الإحساس.",
-    root: "بيشتغل كمهرب سريع من التوتر أو الوحدة أو الملل، وبيدّي جرعة دوبامين عالية بمجهود صفر. ومع التكرار، المخ بيحتاج تحفيز أقوى للوصول لنفس الإحساس.",
+    desc: "استهلاك متكرر بيخرج عن السيطرة، وممكن يأثر على التوقعات من العلاقات الحقيقية وعلى الرضا فيها، وبيسبب ضيق وتأنيب مستمر للشخص.",
+    root: "بيشتغل كمهرب سريع من التوتر أو الوحدة أو الملل، وبيدّي جرعة دوبامين عالية بمجهود صفر. وعند بعض الناس، مع التكرار بيحتاجوا وقت أطول أو محتوى مختلف عشان يوصلوا لنفس الإحساس.",
     scenario: "شخص بيلجأ ليه كل ما يحس بضغط أو وحدة، وبيلاحظ إنه محتاج وقت أطول كل مرة، وبيأثر على علاقته الواقعية.",
     signs: ["زيادة الوقت أو التكرار باستمرار", "تأثير ملحوظ على العلاقات الواقعية", "محاولات توقف متكررة وفاشلة"],
     tip: "ده من الأنواع اللي بتستفيد كتير من <b>الدعم المتخصص</b> أو مجموعات الدعم، مش بس قرار فردي."
@@ -1409,7 +1566,7 @@ const behavioralData = [
     root: "الأكل بيرتبط من الطفولة بالأمان والراحة العاطفية. فلما ييجي توتر أو فراغ، المخ بيدوّر على نفس الراحة القديمة، حتى من غير جوع حقيقي.",
     scenario: "دينا مش جعانة، بس بعد يوم متوتر بتلاقي نفسها بتاكل من غير وعي، وبعدها بيجيلها إحساس بالذنب.",
     signs: ["الأكل في لحظات توتر أو ملل أكتر من الجوع", "إحساس بالذنب بعد الأكل بشكل متكرر", "صعوبة في التوقف رغم الشبع"],
-    tip: "قبل ما تاكل، اسأل نفسك: <b>'أنا جعان فعلاً ولا حاسس بحاجة تانية؟'</b> السؤال ده بس بيكسر نص العادة."
+    tip: "قبل ما تاكل، اسأل نفسك: <b>'أنا جعان فعلاً ولا حاسس بحاجة تانية؟'</b> السؤال ده بيكسر جزء كبير من العادة. ولو الموضوع فيه حرمان شديد من الأكل، أو أكل بكميات كبيرة جدًا مع إحساس بفقدان السيطرة، أو تعمّد ترجيع الأكل، ده محتاج <b>مختص في اضطرابات الأكل</b> مش نصيحة عامة."
   },
   {
     title: "إدمان التسوق",
@@ -1458,7 +1615,7 @@ const habitsData = [
     title: "السهر وقلة النوم المزمنة",
     sub: "عادة تراكمية",
     desc: "تأجيل النوم بشكل دائم بيدمر التركيز والمزاج والصحة الجسدية تدريجيًا، حتى لو الأثر مش حاسس بيه يوم بيوم.",
-    root: "السهر غالبًا 'انتقام' على يوم حاسس إنك ما عشتهوش لنفسك، فبتحاول تسرق وقت خاص بيك بالليل. لكنه بيسرق من طاقة بكرة وبيدخّلك في حلقة إرهاق.",
+    root: "السهر كتير بيكون 'انتقام' على يوم حاسس إنك ما عشتهوش لنفسك، فبتحاول تسرق وقت خاص بيك بالليل. لكنه بيسرق من طاقة بكرة وبيدخّلك في حلقة إرهاق.",
     scenario: "فادي يومه كله مشغول، فبيحس إن الليل هو وقته الوحيد، فبيسهر 'انتقامًا'، وبيصحى مكسور وبيكرر.",
     signs: ["النوم بعد منتصف الليل بانتظام", "تعب دائم رغم عدد ساعات كافي ظاهريًا", "صعوبة في التركيز خلال النهار"],
     tip: "ثبّت <b>وقت استيقاظ</b> واحد كل يوم (حتى الإجازات). الجسم بيظبط نفسه على الاستيقاظ مش على النوم."
@@ -1499,16 +1656,39 @@ const habitsData = [
     signs: ["تقليل من حجم المشكلة باستمرار ('مش كده')", "الدفاع التلقائي لما حد يلاحظ السلوك", "مقارنة نفسك بمن هو أسوأ عشان تبرر لنفسك"],
     tip: "اسأل حد <b>تثق فيه فعلاً</b> رأيه بصراحة. الإنكار بيقوى في العزلة وبيضعف قدام شخص صادق."
   }
+  ,{
+    title: "الإفراط في التفكير",
+    sub: "تحليل بلا نهاية من غير فعل",
+    desc: "إعادة نفس الأفكار والمواقف في دماغك مرة ورا مرة، سواء ندم على اللي فات أو قلق من اللي جاي، من غير ما توصل لقرار أو تتحرك.",
+    root: "المخ بيحاول يحس بالسيطرة على حاجة مقلقة، فبيفضل يحللها كأن التفكير الزيادة هيمنع الخطر. لكنه في الحقيقة بيستهلك الطاقة اللي محتاجها للفعل، وبيغذّي الكسل والهروب.",
+    scenario: "نادين بقالها ٣ شهور بتفكر تغيّر شغلها، كل ليلة بتعمل نفس المقارنات في دماغها، ولسه ما بعتتش ولا CV.",
+    signs: ["صعوبة في النوم بسبب أفكار بتلف في دماغك", "إعادة مواقف قديمة وتخيّل ردود مختلفة", "تأجيل القرارات خوفًا من الاختيار الغلط"],
+    tip: "خصص <b>١٥ دقيقة 'وقت قلق'</b> في اليوم تكتب فيها كل اللي شاغلك، وبعدها اسأل: إيه أصغر خطوة أقدر أعملها؟ الفعل هو العلاج الوحيد للتفكير الزيادة."
+  }
 ];
 
 const planSteps = [
-  { title:"لاحظ بصدق", desc:"سجّل امتى وفين بيحصل السلوك، من غير حكم على نفسك. مجرد الملاحظة بتقلل قوة السلوك التلقائي." },
-  { title:"افهم المحفّز الحقيقي", desc:"اسأل نفسك: إيه الشعور اللي بهرب منه فعليًا بالسلوك ده؟ ملل، توتر، وحدة، خوف من فشل؟" },
-  { title:"صغّر الهدف", desc:"ابدأ بأصغر خطوة ممكنة بدل التغيير الجذري المفاجئ. التغيير الكبير بيفشل أسرع من الصغير." },
-  { title:"غيّر البيئة", desc:"شيل المحفزات اللي بتسهّل السلوك، أو خليها صعبة الوصول. البيئة أقوى من الإرادة على المدى الطويل." },
-  { title:"استبدل بدل ما تمنع", desc:"دوّر على بديل صحي يدّيك جزء من نفس الإحساس بالراحة. المنع وحده بيخلق فراغ بيرجع يتملى بنفس السلوك." },
-  { title:"ابنِ نظام دعم", desc:"شارك المعركة مع حد تثق فيه. العزلة بتقوّي كل أنواع الإدمان والكسل، والمشاركة بتضعفهم." },
-  { title:"استمر رغم الانتكاسة", desc:"الانتكاسة جزء طبيعي من الطريق مش نهايته. يوم وقعت فيه، كمّل تاني من غير لوم زايد لنفسك." }
+  { title:"لاحظ بصدق", desc:"سجّل امتى وفين بيحصل السلوك، من غير حكم على نفسك. مجرد الملاحظة بتقلل قوة السلوك التلقائي.",
+    how:"لمدة أسبوع، كل مرة يحصل فيها السلوك اكتب: الوقت، المكان، مين كان معاك، وإيه اللي كنت حاسس بيه قبلها بدقايق. استخدم صفحة <a href=\"#journal\" class=\"inline-link\">مذكرة المحفّزات</a>.",
+    mistake:"إنك تبدأ تغيّر فورًا قبل ما تفهم. التغيير من غير ملاحظة زي علاج من غير تشخيص." },
+  { title:"افهم المحفّز الحقيقي", desc:"اسأل نفسك: إيه الشعور اللي بهرب منه فعليًا بالسلوك ده؟ ملل، توتر، وحدة، خوف من فشل؟",
+    how:"راجع تسجيلاتك ودوّر على النمط المتكرر. غالبًا هتلاقي ٢ أو ٣ محفّزات بس ورا أغلب المرات، مثلًا 'بالليل لوحدي' أو 'بعد ضغط في الشغل'.",
+    mistake:"إنك تفتكر إن السلوك نفسه هو المشكلة. السلوك هو الحل الغلط لمشكلة حقيقية، ولازم تعرفها." },
+  { title:"صغّر الهدف", desc:"ابدأ بأصغر خطوة ممكنة بدل التغيير الجذري المفاجئ. التغيير الكبير بيفشل أسرع من الصغير.",
+    how:"اسأل نفسك: إيه نسخة من الهدف أقدر أعملها حتى في أسوأ يوم عندي؟ لو 'هبطّل الموبايل' صعب، ابدأ بـ'مفيش موبايل أول ١٥ دقيقة بعد ما أصحى'.",
+    mistake:"إنك ترفع الهدف بسرعة أول ما تنجح أسبوع. ثبّت الخطوة الأول، والزيادة تكون تدريجية." },
+  { title:"غيّر البيئة", desc:"شيل المحفزات اللي بتسهّل السلوك، أو خليها صعبة الوصول. البيئة أقوى من الإرادة على المدى الطويل.",
+    how:"زوّد 'الاحتكاك' قدام السلوك الغلط (امسح التطبيق، ما تشتريش الحاجة أصلًا، سيب الموبايل برّه الأوضة)، وقلّل الاحتكاك قدام السلوك الصح (حضّر لبس الرياضة من بالليل).",
+    mistake:"إنك تعتمد إنك 'هتقاوم' والمحفّز قدامك. كل مقاومة بتستهلك من طاقتك." },
+  { title:"استبدل بدل ما تمنع", desc:"دوّر على بديل صحي يدّيك جزء من نفس الإحساس بالراحة. المنع وحده بيخلق فراغ بيرجع يتملى بنفس السلوك.",
+    how:"اكتب خطة بصيغة 'لو حصل كذا، هعمل كذا' (مثلًا: لو حسيت بملل بالليل، هكلّم صاحب أو أطلع أتمشى). الخطط المكتوبة بالصيغة دي بتزوّد فرص التنفيذ بشكل ملحوظ مقارنة بالنية العامة.",
+    mistake:"إنك تختار بديل صعب أو ممل جدًا. البديل لازم يكون سهل ومتاح في نفس اللحظة." },
+  { title:"ابنِ نظام دعم", desc:"شارك المعركة مع حد تثق فيه. العزلة بتقوّي كل أنواع الإدمان والكسل، والمشاركة بتضعفهم.",
+    how:"اختار شخص واحد تقوله بصراحة إيه اللي بتحاول تعمله، واتفقوا على متابعة بسيطة (رسالة كل يوم أو كل أسبوع). في الحالات الأقوى، مجموعات الدعم أو المختص جزء أساسي من النظام ده.",
+    mistake:"إنك تخبي محاولتك عشان 'لو فشلت محدش يعرف'. السرية بتحمي العادة مش بتحميك." },
+  { title:"استمر رغم الانتكاسة", desc:"الانتكاسة جزء طبيعي من الطريق مش نهايته. يوم وقعت فيه، كمّل تاني من غير لوم زايد لنفسك.",
+    how:"اعمل قاعدة 'مفيش مرتين ورا بعض': لو وقعت النهارده، بكره بالذات ترجع للخطة. وبعد أي زلة، اسأل: إيه اللي سبقها؟ وإيه اللي هعمله مختلف المرة الجاية؟",
+    mistake:"إنك تعتبر الزلة دليل إنك 'مش هتقدر'، فتسيب الخطة كلها." }
 ];
 
 const checkItems = [
@@ -1586,6 +1766,8 @@ document.getElementById('plan-steps').innerHTML = planSteps.map((s,i)=>`
     <div>
       <h3>${s.title}</h3>
       <p>${s.desc}</p>
+      ${s.how ? `<div class="step-how"><span>إزاي تطبّقها</span>${s.how}</div>` : ''}
+      ${s.mistake ? `<div class="step-mistake"><span>غلطة شائعة</span>${s.mistake}</div>` : ''}
     </div>
   </div>
 `).join('');
@@ -1610,8 +1792,8 @@ const msgEl = document.getElementById('check-msg');
 function messageFor(n){
   if(n === 0) return "اختر العبارات اللي تنطبق عليك عشان تشوف رسالة مناسبة.";
   if(n <= 2) return "مؤشرات قليلة. حافظ على وعيك بيها قبل ما تكبر.";
-  if(n <= 5) return "في حاجة محتاجة انتباه. جرب تطبّق خطوة واحدة من خطة التعافي فوق على أكتر عبارة بتأثر عليك.";
-  return "العدد ده يستاهل وقت واهتمام جدي. ممكن تفيدك مساعدة متخصصة جنب جهدك الشخصي — شوف قسم 'طلب المساعدة' تحت.";
+  if(n <= 5) return "في حاجة محتاجة انتباه. جرب تطبّق خطوة واحدة من صفحة 'خطة التعافي' على أكتر عبارة بتأثر عليك.";
+  return "العدد ده يستاهل وقت واهتمام جدي. ممكن تفيدك مساعدة متخصصة جنب جهدك الشخصي — شوف صفحة 'طلب المساعدة' وفيها أرقام دعم مجانية.";
 }
 
 function updateCheck(){
@@ -1646,9 +1828,9 @@ updateProgress();
 
 // ---------------- URGE TOOL ----------------
 const urgeSteps = [
-  { label:"الخطوة ١ — توقّف", title:"لاحظ إن دي مجرد موجة", html:"<p class='urge-text'>اللي حاسس بيه دلوقتي رغبة، مش أمر. الرغبة بتعلى لأقصاها وبعدين بتنزل لوحدها خلال ٥ لـ ٢٠ دقيقة لو ما طعمتهاش. انت مش محتاج تقاومها، محتاج بس تستناها تعدّي.</p>" },
+  { label:"الخطوة ١ — توقّف", title:"لاحظ إن دي مجرد موجة", html:"<p class='urge-text'>اللي حاسس بيه دلوقتي رغبة، مش أمر. الرغبة بتعلى لأقصاها وبعدين بتنزل لوحدها، وغالبًا ده بياخد أقل من نص ساعة لو ما طعمتهاش. انت مش محتاج تقاومها، محتاج بس تستناها تعدّي.</p>" },
   { label:"الخطوة ٢ — تنفّس", title:"اهدّي جسمك الأول", html:"<div class='breath-ring'>شهيق… زفير</div><p class='urge-text'>خد شهيق بطيء من الأنف لمدة ٤ ثواني، احبسه ٤، وازفر ٤. كرر مع الدايرة دي شوية. ده بيقلل التوتر اللي بيغذّي الرغبة.</p>" },
-  { label:"الخطوة ٣ — اسأل", title:"إيه اللي محتاجه فعلاً؟", html:"<p class='urge-text'>الرغبة دي بتحاول تغطّي على شعور تاني. اسأل نفسك بصدق: أنا زهقان؟ متوتر؟ وحيد؟ تعبان؟ تسمية الشعور الحقيقي بيضعّف سيطرة السلوك عليك.</p>" },
+  { label:"الخطوة ٣ — اسأل", title:"إيه اللي محتاجه فعلاً؟", html:"<p class='urge-text'>الرغبة غالبًا بتغطّي على احتياج تاني. افحص نفسك بسرعة بأربع أسئلة:</p><div class='halt'><span><b>جعان؟</b> كُل حاجة الأول</span><span><b>متضايق أو غضبان؟</b> اكتب أو اتكلم</span><span><b>وحيد؟</b> كلّم حد</span><span><b>تعبان؟</b> نام أو ارتاح</span></div><p class='urge-text'>تلبية الاحتياج الحقيقي بتضعّف الرغبة أكتر من أي مقاومة.</p>" },
   { label:"الخطوة ٤ — أجّل", title:"اتفّق مع نفسك على ١٠ دقايق", html:"<p class='urge-text'>متقولش 'مش هعملها أبدًا'. قول 'مش دلوقتي، بعد ١٠ دقايق'. اعمل أي حاجة بديلة في الوقت ده. غالبًا الموجة هتكون عدّت قبل ما الوقت يخلص.</p>" },
   { label:"خلصت", title:"انت عدّيت الموجة", html:"<p class='urge-text'>كل مرة تعدّي فيها الموجة من غير ما تستجيب، بتضعّف العادة شوية. مش مهم تكون مثالي، المهم تكرر. لو وقعت مرة، ارجع للخطوة الأولى من غير لوم.</p>" }
 ];
@@ -1673,8 +1855,8 @@ urgePrev.addEventListener('click', ()=>{ if(urgeIdx>0){ urgeIdx--; renderUrge();
 renderUrge();
 
 // ---------------- REPLACEMENT BUILDER ----------------
-const cues = ["الملل","التوتر","الوحدة","التعب","القلق قبل مهمة","بعد خناقة"];
-const alts = ["مشي ٥ دقايق","اتصال بصديق","كتابة اللي حاسس بيه","تمرين تنفّس","كوباية مية وحركة","مهمة صغيرة دقيقتين"];
+const cues = ["الملل","التوتر","الوحدة","التعب","القلق قبل مهمة","بعد خناقة","قبل النوم","بعد ما أصحى","لما أكون لوحدي في البيت"];
+const alts = ["مشي ٥ دقايق","اتصال بصديق","كتابة اللي حاسس بيه","تمرين تنفّس","كوباية مية وحركة","مهمة صغيرة دقيقتين","دُش سريع","قراءة ٥ صفحات","أخرج من المكان اللي أنا فيه"];
 let selCue = null, selAlt = null;
 const cueChips = document.getElementById('cueChips');
 const altChips = document.getElementById('altChips');
@@ -1705,7 +1887,7 @@ const days = [
   { t:"حدد عدوّك الواحد", d:"اختر عادة واحدة بس تركّز عليها الأسبوع ده، مش كل حاجة مرة واحدة." },
   { t:"راقب من غير تغيير", d:"النهارده بس لاحظ امتى وفين بتحصل، واكتبها. مفيش ضغط على نفسك." },
   { t:"غيّر بيئة واحدة", d:"شيل محفّز واحد من طريقك (التطبيق، الأكل، أي trigger) وخليه صعب الوصول." },
-  { t:"جرّب البديل", d:"طبّق الخطة اللي بنيتها فوق مرة واحدة على الأقل النهارده." },
+  { t:"جرّب البديل", d:"طبّق الخطة اللي بنيتها في صفحة 'ابنِ بديلك' مرة واحدة على الأقل النهارده." },
   { t:"خطوة الدقيقتين", d:"على المهمة اللي بتأجّلها، اعمل أول دقيقتين بس منها، وبعدها انت حر." },
   { t:"كلّم حد", d:"شارك اللي بتحاول تعمله مع شخص واحد تثق فيه. العزلة بتقوّي العادة." },
   { t:"راجع وكمّل", d:"بصّ على أسبوعك من غير حكم قاسي. اختر خطوة واحدة تكمّلها الأسبوع الجاي." }
@@ -1794,11 +1976,11 @@ const spyObserver = new IntersectionObserver((entries)=>{
     }
   });
 }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
-spySections.forEach(s=> spyObserver.observe(s));
+// scroll-spy replaced by page router
 
 // ---------------- READING TIME ----------------
 (function(){
-  const text = document.body.innerText || '';
+  const clone = document.body.cloneNode(true); clone.querySelectorAll('script, style, svg, .sidebar, nav').forEach(n=>n.remove()); const text = clone.textContent || '';
   const words = text.trim().split(/\s+/).length;
   const mins = Math.max(1, Math.round(words / 200));
   const el = document.getElementById('readTime');
@@ -1868,6 +2050,7 @@ function renderQuiz(){
 }
 renderQuiz();
 
+function esc(s){ return String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 // ---------------- TRIGGER JOURNAL ----------------
 const journalEntries = [];
 const journalList = document.getElementById('journalList');
@@ -1880,8 +2063,8 @@ function renderJournal(){
   }
   journalList.innerHTML = journalEntries.map((e,i)=>`
     <div class="j-entry">
-      <span class="j-sit">${e.sit}</span>
-      ${e.feel ? `<span class="j-feel">${e.feel}</span>` : ''}
+      <span class="j-sit">${esc(e.sit)}</span>
+      ${e.feel ? `<span class="j-feel">${esc(e.feel)}</span>` : ''}
       <button class="j-del" data-i="${i}" title="حذف">✕</button>
     </div>`).join('');
   journalList.querySelectorAll('.j-del').forEach(b=>{
@@ -1902,27 +2085,32 @@ const mpHabit = document.getElementById('mpHabit');
 const mpIdentity = document.getElementById('mpIdentity');
 const mpWhy = document.getElementById('mpWhy');
 const mpStep = document.getElementById('mpStep');
+const mpPerson = document.getElementById('mpPerson');
+const mpSlip = document.getElementById('mpSlip');
 const mpPreview = document.getElementById('mpPreview');
 function renderMyPlan(){
-  const h = mpHabit.value.trim(), id = mpIdentity.value.trim(), wy = mpWhy.value.trim(), st = mpStep.value.trim();
-  if(!h && !id && !wy && !st){
-    mpPreview.innerHTML = '<span class="mp-empty">املأ الفراغات فوق وخطتك هتظهر هنا جاهزة للطباعة.</span>';
+  const h = mpHabit.value.trim(), id = mpIdentity.value.trim(), wy = mpWhy.value.trim(), st = mpStep.value.trim(), pr = mpPerson.value.trim(), sl = mpSlip.value.trim();
+  if(!h && !id && !wy && !st && !pr && !sl){
+    mpPreview.innerHTML = '<span class="mp-empty">املأ الخانات وخطتك هتظهر هنا جاهزة للطباعة.</span>';
     return;
   }
   let out = '';
-  if(h) out += `العادة اللي بحاربها: <b>${h}</b>.<br>`;
-  if(id) out += `الشخص اللي عايز أبقاه: <span class="teal">${id}</span>.<br>`;
-  if(wy) out += `الـ"ليه" العميق: <span class="teal">${wy}</span>.<br>`;
-  if(st) out += `خطوتي النهارده: <b>${st}</b>.`;
+  if(h) out += `العادة اللي بحاربها: <b>${esc(h)}</b>.<br>`;
+  if(id) out += `الشخص اللي عايز أبقاه: <span class="teal">${esc(id)}</span>.<br>`;
+  if(wy) out += `الـ"ليه" العميق: <span class="teal">${esc(wy)}</span>.<br>`;
+  if(st) out += `خطوتي النهارده: <b>${esc(st)}</b>.`;
+  if(pr) out += `<br>في لحظة الضعف هكلّم: <b>${esc(pr)}</b>.`;
+  if(sl) out += `<br>لو وقعت: <span class="teal">${esc(sl)}</span>.`;
   if(selCue && selAlt) out += `<br>خطة لحظة الرغبة: لما أحس بـ <b>${selCue}</b>، هعمل <span class="teal">${selAlt}</span>.`;
-  if(journalEntries.length) out += `<br>محفّزاتي المسجّلة: ${journalEntries.map(e=>e.sit).join('، ')}.`;
+  if(journalEntries.length) out += `<br>محفّزاتي المسجّلة: ${journalEntries.map(e=>esc(e.sit)).join('، ')}.`;
   mpPreview.innerHTML = out;
 }
-[mpHabit, mpIdentity, mpWhy, mpStep].forEach(inp=> inp.addEventListener('input', renderMyPlan));
+[mpHabit, mpIdentity, mpWhy, mpStep, mpPerson, mpSlip].forEach(inp=> inp.addEventListener('input', renderMyPlan));
 renderMyPlan();
 document.getElementById('mpPrint').addEventListener('click', ()=>{ renderMyPlan(); window.print(); });
 document.getElementById('mpFill').addEventListener('click', ()=>{
-  if(selCue && !mpHabit.value) mpHabit.value = 'سلوك مرتبط بـ' + selCue;
+  if(selCue && selAlt && !mpStep.value) mpStep.value = 'لما أحس بـ' + selCue + ' هعمل ' + selAlt;
+  if(!selCue || !selAlt) alert('اختار محفّز وبديل الأول من أداة "ابنِ بديلك" عشان أقدر أملأ الخطة منها.');
   renderMyPlan();
   mpPreview.scrollIntoView({ behavior:'smooth', block:'center' });
 });
@@ -1931,9 +2119,9 @@ document.getElementById('mpFill').addEventListener('click', ()=>{
 const faqs = [
   { q:"قد إيه بياخد وقت عشان أتغيّر فعلاً؟", a:"مفيش رقم سحري. الأبحاث بتقول إن متوسط تثبيت عادة جديدة حوالي شهرين، ومدى التفاوت كبير جدًا بين الناس. والإدمان القوي ممكن ياخد شهور أطول مع انتكاسات. المهم مش السرعة، المهم إنك تكمّل رغم البطء، وإن فوت يوم واحد مش بيبوّظ التقدّم." },
   { q:"وقعت ورجعت للسلوك، يعني فشلت؟", a:"لأ. الزلة جزء طبيعي من الطريق. الفشل الوحيد هو إنك تستسلم خالص. ارجع كمّل من نفس النقطة من غير جلد ذات." },
-  { q:"أبدأ بكام عادة في نفس الوقت؟", a:"واحدة بس. محاولة تغيير كل حاجة مرة واحدة بتستهلك إرادتك بسرعة وبتفشل. ركّز على عدو واحد لحد ما يثبت، وبعدها انتقل للي بعده." },
+  { q:"أبدأ بكام عادة في نفس الوقت؟", a:"واحدة بس. محاولة تغيير كل حاجة مرة واحدة بتشتّت انتباهك ومجهودك، وأول ما واحدة تقع بتجرّ الباقي معاها. ركّز على عدو واحد لحد ما يثبت، وبعدها انتقل للي بعده." },
   { q:"إمتى أعرف إني محتاج دكتور أو مختص؟", a:"لو حاولت توقف أكتر من مرة وفشلت، أو السلوك بيأثر على شغلك وعلاقاتك، أو فيه أعراض جسدية عند التوقف — دي إشارات إن المساعدة المتخصصة هتفرق معاك." },
-  { q:"الإرادة عندي ضعيفة، يعني مفيش أمل؟", a:"الإرادة مش صفة ثابتة، دي طاقة بتتأثر بالنوم والتوتر والبيئة. لما تظبط الأساس وتسهّل السلوك الصح وتصعّب الغلط، مش هتحتاج إرادة خارقة أصلاً." },
+  { q:"الإرادة عندي ضعيفة، يعني مفيش أمل؟", a:"الإرادة مش صفة ثابتة بتتولد بيها، دي قدرة بتتأثر بالنوم والتوتر والجوع والبيئة. والأهم إن الناس الناجحة في التغيير مش بتعتمد عليها كتير أصلًا. لما تظبط الأساس وتسهّل السلوك الصح وتصعّب الغلط، مش هتحتاج إرادة خارقة أصلاً." },
   { q:"ليه بحس بذنب بعد السلوك ومع ذلك بكرره؟", a:"الذنب نفسه بيبقى شعور مزعج، والمخ بيهرب منه بنفس السلوك المريح — فتدخل في حلقة. كسر الحلقة بيبدأ بإنك تستبدل الجلد بالتفهّم، مش بإنك تزوّد القسوة." }
 ];
 const faqGroup = document.getElementById('faqGroup');
@@ -1962,7 +2150,7 @@ faqGroup.querySelectorAll('.myth-q').forEach(btn=>{
       const checks = [...checkList.querySelectorAll('input')].map((i,idx)=> i.checked ? idx : -1).filter(i=>i>=0);
       localStorage.setItem(KEY, JSON.stringify({
         journal: journalEntries,
-        plan: { h: mpHabit.value, id: mpIdentity.value, wy: mpWhy.value, st: mpStep.value },
+        plan: { h: mpHabit.value, id: mpIdentity.value, wy: mpWhy.value, st: mpStep.value, pr: mpPerson.value, sl: mpSlip.value },
         days: [...doneDays],
         checks,
         theme: document.documentElement.getAttribute('data-theme') || ''
@@ -1974,7 +2162,7 @@ faqGroup.querySelectorAll('.myth-q').forEach(btn=>{
   if(s){
     if(s.theme) document.documentElement.setAttribute('data-theme', s.theme);
     if(Array.isArray(s.journal)) s.journal.forEach(e=> journalEntries.push(e));
-    if(s.plan){ mpHabit.value=s.plan.h||''; mpIdentity.value=s.plan.id||''; mpWhy.value=s.plan.wy||''; mpStep.value=s.plan.st||''; }
+    if(s.plan){ mpHabit.value=s.plan.h||''; mpIdentity.value=s.plan.id||''; mpWhy.value=s.plan.wy||''; mpStep.value=s.plan.st||''; mpPerson.value=s.plan.pr||''; mpSlip.value=s.plan.sl||''; }
     if(Array.isArray(s.days)) s.days.forEach(d=>{
       doneDays.add(String(d));
       const row = track.querySelector('.day-row[data-day="'+d+'"]'); if(row) row.classList.add('done');
@@ -1986,7 +2174,7 @@ faqGroup.querySelectorAll('.myth-q').forEach(btn=>{
   const _rp = renderMyPlan;  renderMyPlan  = function(){ _rp(); save(); };
   const _uc = updateChallenge; updateChallenge = function(){ _uc(); save(); };
   const _uk = updateCheck; updateCheck = function(){ _uk(); save(); };
-  [mpHabit, mpIdentity, mpWhy, mpStep].forEach(inp=> inp.addEventListener('input', save));
+  [mpHabit, mpIdentity, mpWhy, mpStep, mpPerson, mpSlip].forEach(inp=> inp.addEventListener('input', save));
   checkList.addEventListener('change', save);
   themeToggle.addEventListener('click', save);
   _rj(); _rp(); _uc(); _uk();
@@ -1994,10 +2182,135 @@ faqGroup.querySelectorAll('.myth-q').forEach(btn=>{
   // clear-all button
   const clearBtn = document.getElementById('clearData');
   if(clearBtn) clearBtn.addEventListener('click', ()=>{
-    if(!confirm('هتتمسح كل بياناتك المحفوظة (المذكرة، الخطة، التحدي، التحقق). متأكد؟')) return;
-    try{ localStorage.removeItem(KEY); }catch(e){}
+    if(!confirm('هتتمسح كل بياناتك المحفوظة (المذكرة، الخطة، التحدي، التحقق، وتقدّم القراءة). متأكد؟')) return;
+    try{ localStorage.removeItem(KEY); localStorage.removeItem('selfMasteryGuide_visited'); }catch(e){}
     location.reload();
   });
+})();
+
+
+// ---------------- STAGES OF CHANGE ----------------
+(function(){
+  const stages = [
+    { n:"مش شايف مشكلة", sub:"ما قبل التفكير", sign:"\"أنا تمام، الناس بتكبّر الموضوع.\"",
+      need:"مش محتاج خطة دلوقتي، محتاج معلومة صادقة. اقرا صفحة 'خريطة الانتكاسة' أو 'تحقق من نفسك' بفضول من غير ضغط، واسأل حد بتثق فيه هو شايف إيه.",
+      avoid:"إن حد يضغطك أو يهددك تتغير. الضغط في المرحلة دي بيزوّد الإنكار.", link:"#selfcheck", linkText:"تحقق من نفسك" },
+    { n:"عارف بس متردد", sub:"التفكير", sign:"\"عارف إنها مشكلة… بس مش دلوقتي.\"",
+      need:"وزّن الموضوع بصراحة: اكتب إيه اللي بتكسبه من السلوك وإيه اللي بيكلّفك، على المدى القريب والبعيد. التردد هنا طبيعي ومش علامة ضعف.",
+      avoid:"إنك تفضل مستني 'اللحظة المناسبة' أو الحماس. التردد ممكن يطول سنين لو ما اتحسمش.", link:"#why", linkText:"الـ\"ليه\" العميق" },
+    { n:"ناوي أبدأ قريب", sub:"الاستعداد", sign:"\"هبدأ أول الشهر، وبجهّز نفسي.\"",
+      need:"حوّل النية لخطة محددة: هتبدأ امتى بالظبط، إيه أول خطوة، إيه المحفّزات المتوقعة، ومين هيساندك. وقلّل المحفّزات من البيئة قبل يوم البداية.",
+      avoid:"خطط ضخمة غير واقعية، أو إنك تأجّل يوم البداية مرة ورا مرة.", link:"#myplan", linkText:"خطتي الشخصية" },
+    { n:"بدأت فعلاً", sub:"الفعل", sign:"\"بقالي أسابيع بطبّق، وصعب بس ماشي.\"",
+      need:"دي أكتر مرحلة محتاج فيها أدوات: البدائل، لحظة الرغبة، المذكرة، والدعم. وكافئ نفسك على الاستمرار مش بس على النتيجة.",
+      avoid:"الثقة الزيادة بدري والتعرّض للمحفّزات القديمة 'عشان تختبر نفسك'.", link:"#urge", linkText:"لحظة الرغبة" },
+    { n:"ثابت ومستمر", sub:"المحافظة", sign:"\"بقالي شهور كويس، والموضوع بقى أسهل.\"",
+      need:"راقب العلامات المبكرة للانتكاسة، واهتم بالأساس (نوم، علاقات، حركة)، وابني حياة فيها متع ومعنى يغنوك عن السلوك القديم.",
+      avoid:"إنك تفتكر إنك خلصت خالص وتسيب كل اللي ساعدك، أو تستبدل الإدمان القديم بواحد جديد.", link:"#relapse", linkText:"خريطة الانتكاسة" }
+  ];
+  const row=document.getElementById('stageRow'), det=document.getElementById('stageDetail');
+  row.innerHTML = stages.map((s,i)=>'<button class="stage-btn" type="button" data-i="'+i+'"><span class="st-num">'+(i+1)+'</span><span class="st-name">'+s.n+'</span><span class="st-sub">'+s.sub+'</span></button>').join('');
+  row.querySelectorAll('.stage-btn').forEach(b=>b.addEventListener('click',()=>{
+    row.querySelectorAll('.stage-btn').forEach(x=>x.classList.remove('active')); b.classList.add('active');
+    const s=stages[+b.dataset.i];
+    det.innerHTML='<p class="st-sign">'+s.sign+'</p><div class="st-cols"><div class="st-need"><span>المطلوب منك دلوقتي</span>'+s.need+'</div><div class="st-avoid"><span>اللي يوقّعك في المرحلة دي</span>'+s.avoid+'</div></div><a class="btn btn-primary" href="'+s.link+'">روح لصفحة: '+s.linkText+'</a>';
+  }));
+})();
+
+// ---------------- PAGED NAVIGATION (each section is its own page) ----------------
+(function(){
+  document.body.classList.add('paged');
+  const links = [...document.querySelectorAll('#sidebar .sidebar-nav a[href^="#"]')];
+  const pages = links.map(a=>a.getAttribute('href').slice(1)).filter(id=> id!=='home' && document.getElementById(id));
+  const titleOf = id => { const s=document.getElementById(id); const t=s && s.querySelector('.section-title'); return t ? t.textContent.trim() : id; };
+
+  // home table of contents, built from the sidebar groups
+  const toc = document.getElementById('homeToc');
+  let tocHtml = '<h2 class="toc-title">محتويات الدليل</h2>';
+  document.querySelectorAll('#sidebar .sb-group').forEach(g=>{
+    const items = [...g.querySelectorAll('a')].filter(a=> a.getAttribute('href')!=='#home');
+    if(!items.length) return;
+    tocHtml += '<div class="toc-group"><span class="toc-label">'+g.querySelector('.sb-label').textContent+'</span><div class="toc-grid">'+
+      items.map(a=>'<a class="toc-card" href="'+a.getAttribute('href')+'">'+a.textContent+'</a>').join('')+'</div></div>';
+  });
+  toc.innerHTML = tocHtml;
+
+  // prev / next pager + page counter inside every page
+  pages.forEach((id,i)=>{
+    const wrap = document.getElementById(id).querySelector('.wrap');
+    const eyebrow = wrap.querySelector('.eyebrow');
+    if(eyebrow){ const c=document.createElement('span'); c.className='page-count'; c.textContent='صفحة '+(i+1)+' من '+pages.length; eyebrow.before(c); }
+    const prev = i>0 ? pages[i-1] : 'home';
+    const prevName = i>0 ? titleOf(pages[i-1]) : 'الصفحة الرئيسية';
+    const next = pages[i+1];
+    const nav = document.createElement('div');
+    nav.className='pager';
+    nav.innerHTML = '<a href="#'+prev+'"><span class="pg-dir">→ السابق</span><span class="pg-name">'+prevName+'</span></a>'+
+      (next ? '<a class="pg-next" href="#'+next+'"><span class="pg-dir">التالي ←</span><span class="pg-name">'+titleOf(next)+'</span></a>' : '<span class="pg-spacer"></span>');
+    wrap.appendChild(nav);
+  });
+
+  // one-line summary at the top of each page
+  const SUMMARIES = {"quiz": "سؤالين بس بيحددوا نوع تحديك وأنسب صفحة تبدأ بيها.", "laziness": "الكسل ست أنواع مختلفة، وغالبًا وراه إرهاق أو خوف أو فقدان معنى، مش عيب في شخصيتك.", "addiction": "الإدمان بيختطف نظام المكافأة في المخ. بعضه تشخيص طبي معتمد، وبعضه نمط قهري، والأخطر محتاج إشراف متخصص.", "habits": "عادات يومية صغيرة زي السهر وجلد الذات والمقارنة بتهدّك بالتدريج من غير ما تحس.", "mechanism": "كل كسل وإدمان وعادة سيئة بيمشوا في نفس الحلقة: محفّز ← رغبة ← هروب ← راحة مؤقتة ← ذنب.", "brain": "المخ بيقدر يعيد بناء نفسه. الصعوبة في الأول حقيقية لكنها مؤقتة وبتقل مع الوقت.", "urge": "الرغبة موجة بتعلى وتنزل لوحدها في دقايق. مش لازم تقاومها، لازم تعدّيها.", "identity": "أقوى تغيير بيبدأ من 'مين عايز أبقى'، مش من 'إيه اللي عايز أبطّله'.", "why": "الحماس بيخلص، لكن السبب العميق بيفضل. اسأل 'ليه؟' لحد ما توصل لقيمة حقيقية.", "stages": "التغيير بيمشي على مراحل، والأداة الصح هي اللي تناسب المرحلة اللي انت فيها دلوقتي.", "distinction": "العادة والاستخدام الضار والإدمان خط متدرّج، وكل ما سيطرتك قلّت والضرر زاد، كل ما احتجت مساعدة متخصصة أكتر.", "plan": "سبع خطوات بالترتيب: لاحظ، افهم، صغّر، غيّر البيئة، استبدل، اطلب دعم، كمّل رغم الوقوع.", "builder": "اربط المحفّز ببديل صحي محدد مسبقًا، عشان القرار يتاخد وانت هادي مش وانت في لحظة الرغبة.", "challenge": "سبع خطوات صغيرة لسبع أيام، هدفها تكسر الجمود مش تغيّر حياتك في أسبوع.", "journal": "سجّل كل مرة السلوك بيحصل وإيه اللي كنت حاسس بيه، والنمط هيبان لك لوحده.", "myplan": "كل اختياراتك في صفحة واحدة تقدر تطبعها وتعلّقها قدامك.", "relapse": "الانتكاسة بتبدأ في المشاعر والأفكار قبل السلوك بأسابيع، ولو مسكتها بدري تقدر توقفها.", "foundations": "النوم والحركة والعلاقات والأكل هم الأرض اللي أي تغيير بيقف عليها.", "myths": "أفكار منتشرة وغلط، زي الـ٢١ يوم و'الإرادة كفاية'، وبتخلّي ناس كتير تستسلم بدري.", "faq": "إجابات مباشرة على أكتر الأسئلة اللي بتيجي في بال أي حد بيحاول يتغيّر.", "selfcheck": "عشر عبارات تقيس بيها وضعك دلوقتي بصدق، من غير ما تكون تشخيص.", "help": "إمتى تطلب مساعدة، وتطلبها منين، وإيه اللي هتلاقيه، وإزاي تساند حد بتحبه."};
+  pages.forEach(id=>{
+    const lede = document.getElementById(id).querySelector('.section-lede');
+    if(lede && SUMMARIES[id]){
+      const box=document.createElement('div'); box.className='page-summary';
+      box.innerHTML='<b>الخلاصة</b><span>'+SUMMARIES[id]+'</span>';
+      lede.after(box);
+    }
+  });
+
+  // remember visited pages and the last page read
+  const VKEY='selfMasteryGuide_visited';
+  let visited=[], last=null;
+  try{ const v=JSON.parse(localStorage.getItem(VKEY)); if(v){ visited=v.visited||[]; last=v.last||null; } }catch(e){}
+  const saveVisited=()=>{ try{ localStorage.setItem(VKEY, JSON.stringify({visited, last})); }catch(e){} };
+
+  const progress=document.createElement('div'); progress.className='home-progress';
+  toc.prepend(progress);
+  function paintVisited(){
+    document.querySelectorAll('#sidebar .sidebar-nav a, .toc-card').forEach(a=>{
+      a.classList.toggle('visited', visited.includes(a.getAttribute('href').slice(1)));
+    });
+    const n=visited.filter(v=>pages.includes(v)).length;
+    const resume = last && pages.includes(last) && n < pages.length
+      ? '<a class="btn btn-primary" href="#'+last+'">كمّل من "'+titleOf(last)+'"</a>'
+      : (n===0 ? '<a class="btn btn-primary" href="#'+pages[0]+'">ابدأ القراءة</a>' : '');
+    progress.innerHTML='<span class="hp-text">قريت '+n+' من '+pages.length+' صفحة</span><div class="hp-track"><div class="hp-fill" style="width:'+(n/pages.length*100)+'%"></div></div>'+resume;
+  }
+
+  // keyboard: in RTL the left arrow moves forward
+  document.addEventListener('keydown', e=>{
+    const t=e.target; if((t && t.closest && t.closest('input, textarea, select, button')) || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const cur = decodeURIComponent(location.hash.slice(1));
+    const i = pages.indexOf(cur);
+    if(e.key==='ArrowLeft'){ location.hash = i<0 ? pages[0] : (pages[i+1] || pages[i]); }
+    if(e.key==='ArrowRight' && i>=0){ location.hash = i>0 ? pages[i-1] : 'home'; }
+  });
+  document.querySelectorAll('.pager').forEach(pg=>{
+    const k=document.createElement('span'); k.className='kbd-hint';
+    k.textContent='تقدر تتنقّل بأسهم الكيبورد كمان';
+    pg.after(k);
+  });
+
+  function show(){
+    const id = decodeURIComponent(location.hash.slice(1));
+    const target = pages.includes(id) ? id : 'home';
+    document.body.classList.toggle('on-home', target==='home');
+    document.querySelectorAll('section.section').forEach(s=> s.classList.toggle('page-active', s.id===target));
+    links.forEach(a=> a.classList.toggle('active', a.getAttribute('href')==='#'+target));
+    document.title = (target==='home' ? '' : titleOf(target)+' — ') + 'دليل التحرر من العادة';
+    try{ window.scrollTo({top:0, behavior:'instant'}); }catch(e){ window.scrollTo(0,0); }
+    if(typeof updateProgress==='function') updateProgress();
+    if(target!=='home'){
+      if(!visited.includes(target)) visited.push(target);
+      last = target; saveVisited();
+    }
+    paintVisited();
+  }
+  window.addEventListener('hashchange', show);
+  show();
 })();
 </script>
 </body>
